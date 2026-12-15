@@ -1,0 +1,422 @@
+[
+  {
+    "id": "A1",
+    "nama": "Thinkpad X270 i7 7500U 8gb 256gb",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i7 7500U, RAM 8GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 3199000,
+      "C2": 3636,
+      "C3": 8,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A2",
+    "nama": "Thinkpad T480 i5 8350U 8GB 256GB",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i5 8350U, RAM 8GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 3800000,
+      "C2": 6075,
+      "C3": 8,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A3",
+    "nama": "Thinkpad L14 Gen 1 Ryzen 5 Pro 4500U 8gb 256gb",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "AMD Ryzen 5 Pro 4500U, RAM 8GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 4400000,
+      "C2": 12117,
+      "C3": 8,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A4",
+    "nama": "Thinkpad X13 Gen 2 i5 1145G7 16GB 256GB",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i5 1145G7, RAM 16GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 5750000,
+      "C2": 9152,
+      "C3": 16,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A5",
+    "nama": "Thinkpad X1 Carbon i7 8550U 16GB 512GB",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i7 8550U, RAM 16GB, SSD 512GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 5350000,
+      "C2": 5793,
+      "C3": 16,
+      "C4": 512,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A6",
+    "nama": "HP Elitebook 840 G8 i7 1165G7 16GB 512GB",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i7 1165G7, RAM 16GB, SSD 512GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 3500000,
+      "C2": 9732,
+      "C3": 16,
+      "C4": 512,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A7",
+    "nama": "HP Elitebook 840 G8 i7 1185G7 16GB 512GB",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i7 1185G7, RAM 16GB, SSD 512GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 7600000,
+      "C2": 9835,
+      "C3": 16,
+      "C4": 512,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A8",
+    "nama": "HP Elitebook X360 1030 i5 1145G7 16GB 256GB",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "Intel Core i5 1145G7, RAM 16GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 5799000,
+      "C2": 9152,
+      "C3": 16,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A9",
+    "nama": "HP Elitebook 845 G8 Ryzen 5 Pro 5650U",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "AMD Ryzen 5 Pro 5650U, RAM 8GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 5700000,
+      "C2": 13746,
+      "C3": 8,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A10",
+    "nama": "HP Elitebook 845 G7 Ryzen 5 Pro 4650U",
+    "segmen": "Bekas / Ex-Enterprise",
+    "spesifikasiRingkas": "AMD Ryzen 5 Pro 4650U, RAM 16GB, SSD 256GB, Garansi Toko 1 Bln",
+    "nilai": {
+      "C1": 5400000,
+      "C2": 11900,
+      "C3": 16,
+      "C4": 256,
+      "C5": 1,
+      "C6": 4
+    }
+  },
+  {
+    "id": "A11",
+    "nama": "ADVAN WORKPRO LITE I3 1220P RAM 8GB SSD 256GB W11",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "Intel Core i3-1220P, RAM 8GB, SSD 256GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 5365000,
+      "C2": 15596,
+      "C3": 8,
+      "C4": 256,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A12",
+    "nama": "Workplus RYZEN 5 6600H 16GB 512GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Ryzen 5-6600H, RAM 16GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 7299000,
+      "C2": 18000,
+      "C3": 16,
+      "C4": 512,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A13",
+    "nama": "ADVAN Laptop Workplus AMD RYZEN 7 7735HS 14'' FHD IPS 16GB 512GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Ryzen 7-7735HS, RAM 16GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 10999000,
+      "C2": 22119,
+      "C3": 16,
+      "C4": 512,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A14",
+    "nama": "ADVAN Workplus Heritage Ryzen 5 7535HS 16GB 1TB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Ryzen 5 7535HS, RAM 16GB, SSD 1TB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 11999000,
+      "C2": 17539,
+      "C3": 16,
+      "C4": 1000,
+      "C5": 24,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A15",
+    "nama": "Axioo Hype 5 X3 Ryzen 5 3501U 16GB 256GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Ryzen 5 3500U, RAM 8GB, SSD 256GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 6670000,
+      "C2": 6757,
+      "C3": 8,
+      "C4": 256,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A16",
+    "nama": "AXioo Hype 7 X8 Ryzen 7 7735HS 16GB 512GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Ryzen 7 7735HS, RAM 16GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 12000000,
+      "C2": 22119,
+      "C3": 16,
+      "C4": 512,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A17",
+    "nama": "Axioo Hype X1 AMD Athlon gold 3150C 8GB 256GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Athlon Gold 3150C, RAM 8GB, SSD 256GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 5520000,
+      "C2": 3175,
+      "C3": 8,
+      "C4": 256,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A18",
+    "nama": "Advan AI GEN T Ultra 5 115U 16GB 512GB Touchscreen",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "Intel Core Ultra 5 115U, RAM 16GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 8950000,
+      "C2": 12381,
+      "C3": 16,
+      "C4": 512,
+      "C5": 24,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A19",
+    "nama": "Advan AI GEN Ryzen 7 8845HS 16GB 512GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "AMD Ryzen 7 8845HS, RAM 16GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 11400000,
+      "C2": 28255,
+      "C3": 16,
+      "C4": 512,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A20",
+    "nama": "Axioo Pongo 750 i7 13620H RTX4050 16GB 512GB",
+    "segmen": "Baru / Lokal Tier-2",
+    "spesifikasiRingkas": "Intel Core i7 13620H, RAM 16GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 17330000,
+      "C2": 24389,
+      "C3": 16,
+      "C4": 512,
+      "C5": 12,
+      "C6": 1
+    }
+  },
+  {
+    "id": "A21",
+    "nama": "ACER Aspire Lite AL14 51M i3 1215U 8GB 256GB",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core i3-1215U, RAM 8GB, SSD 256GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 5730000,
+      "C2": 10045,
+      "C3": 8,
+      "C4": 256,
+      "C5": 12,
+      "C6": 2
+    }
+  },
+  {
+    "id": "A22",
+    "nama": "ACER Aspire Lite AL14 51M i3 1215U 8GB 512GB",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core i3-1215U, RAM 8GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 6600000,
+      "C2": 10045,
+      "C3": 8,
+      "C4": 512,
+      "C5": 12,
+      "C6": 2
+    }
+  },
+  {
+    "id": "A23",
+    "nama": "LENOVO V15 G3 i3-1315U 512GB 8GB IPS",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core i3-1315U, RAM 8GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 10499000,
+      "C2": 10941,
+      "C3": 8,
+      "C4": 512,
+      "C5": 24,
+      "C6": 2
+    }
+  },
+  {
+    "id": "A24",
+    "nama": "Lenovo V14 G3 i3-1215U 512GB 8GB IPS",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core i3-1215U, RAM 8GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 9319000,
+      "C2": 10045,
+      "C3": 8,
+      "C4": 512,
+      "C5": 24,
+      "C6": 2
+    }
+  },
+  {
+    "id": "A25",
+    "nama": "ACER Aspire GO 14 AI AG14 71M 5471 Ultra 5 125H 16/512GB",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core Ultra 5 125H, RAM 16GB, SSD 512GB, Garansi Resmi 12 Bln",
+    "nilai": {
+      "C1": 16189000,
+      "C2": 19864,
+      "C3": 16,
+      "C4": 512,
+      "C5": 12,
+      "C6": 3
+    }
+  },
+  {
+    "id": "A26",
+    "nama": "HP Pavillion Plus 14 Ryzen 5 7540U",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "AMD Ryzen 5-7540U, RAM 16GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 9920000,
+      "C2": 18393,
+      "C3": 16,
+      "C4": 512,
+      "C5": 24,
+      "C6": 3
+    }
+  },
+  {
+    "id": "A27",
+    "nama": "HP 15-FD1111TU ULTRA 5-125H 16GB 512GB",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core Ultra 5 125H, RAM 16GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 11830000,
+      "C2": 19864,
+      "C3": 16,
+      "C4": 512,
+      "C5": 24,
+      "C6": 3
+    }
+  },
+  {
+    "id": "A28",
+    "nama": "Acer Swift SFG14 AI Oled - Ultra 5 226V 16GB 1TB",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core Ultra 5-226V, RAM 16GB, SSD 1TB, Garansi Resmi 36 Bln",
+    "nilai": {
+      "C1": 23399000,
+      "C2": 17946,
+      "C3": 16,
+      "C4": 1000,
+      "C5": 36,
+      "C6": 3
+    }
+  },
+  {
+    "id": "A29",
+    "nama": "MSI CYBORG 15 B2RWFKG RTX5060 CORE 5 210H 16GB 512GB",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "Intel Core 5 210H, RAM 16GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 26999000,
+      "C2": 17910,
+      "C3": 16,
+      "C4": 512,
+      "C5": 24,
+      "C6": 3
+    }
+  },
+  {
+    "id": "A30",
+    "nama": "HP Victus 15-fb3704AX Ryzen 5-8645HS 16GB 512GB RTX3050",
+    "segmen": "Baru / Komersial Tier-1",
+    "spesifikasiRingkas": "AMD Ryzen 5-8645HS, RAM 16GB, SSD 512GB, Garansi Resmi 24 Bln",
+    "nilai": {
+      "C1": 17999000,
+      "C2": 21894,
+      "C3": 16,
+      "C4": 512,
+      "C5": 24,
+      "C6": 3
+    }
+  }
+]

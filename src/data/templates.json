@@ -1,0 +1,68 @@
+[
+  {
+    "id": "seimbang",
+    "nama": "Hasil Kuesioner Responden (Default)",
+    "badge": "Kuesioner (Default)",
+    "deskripsi": "Profil pembobotan default hasil agregasi Geometric Mean kuesioner skala Saaty dari 3 responden mahasiswa Sistem Informasi (CR = 7,87%), memprioritaskan Harga (C1), CPU (C2), SSD (C4), dan RAM (C3).",
+    "fokusUtama": ["Harga (C1)", "CPU (C2)", "SSD (C4)", "RAM (C3)"],
+    "upperTriangle": [
+      3,
+      1.709975946676697,
+      1.1856311014966876,
+      6.804092115953367,
+      1.613428646024544,
+      1.4422495703074083,
+      1.912931182772389,
+      6.804092115953367,
+      5.593444710406983,
+      0.5848035476425733,
+      5.12992784003009,
+      2.7589241763811203,
+      4.3267487109222245,
+      2.7589241763811203,
+      0.25131581370971795
+    ]
+  },
+  {
+    "id": "budget-ketat",
+    "nama": "Budget Ketat (Value Hunter)",
+    "badge": "Hemat",
+    "deskripsi": "Memprioritaskan efisiensi harga akuisisi (C1) dan performa CPU (C2) untuk mendapatkan rasio performa-per-rupiah tertinggi.",
+    "fokusUtama": ["Harga (C1)", "CPU (C2)"],
+    "upperTriangle": [
+      2, 3, 4, 6, 5,
+      2, 3, 5, 4,
+      2, 3, 2,
+      2, 2,
+      "1/2"
+    ]
+  },
+  {
+    "id": "komputasi-berat",
+    "nama": "Komputasi Berat (Data & Dev)",
+    "badge": "Performa",
+    "deskripsi": "Memprioritaskan performa multi-core CPU (C2), kapasitas RAM (C3), dan SSD (C4) untuk pemrograman, Docker, olah data, dan machine learning.",
+    "fokusUtama": ["CPU (C2)", "RAM (C3)", "SSD (C4)"],
+    "upperTriangle": [
+      "1/4", "1/3", "1/2", 2, 1,
+      2, 3, 6, 4,
+      2, 5, 3,
+      3, 2,
+      "1/2"
+    ]
+  },
+  {
+    "id": "aman-jangka-panjang",
+    "nama": "Aman & Jangka Panjang",
+    "badge": "Durabilitas",
+    "deskripsi": "Memprioritaskan durasi garansi aktif (C5) serta kualitas rancang bangun dan ekosistem purna jual (C6) untuk ketenangan pemakaian selama masa studi.",
+    "fokusUtama": ["Build & Purna Jual (C6)", "Garansi (C5)"],
+    "upperTriangle": [
+      1, 2, 2, "1/3", "1/4",
+      2, 2, "1/3", "1/4",
+      1, "1/4", "1/5",
+      "1/4", "1/5",
+      1
+    ]
+  }
+]

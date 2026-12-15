@@ -1,0 +1,56 @@
+[
+  {
+    "id": "C1",
+    "nama": "Harga Akuisisi Unit",
+    "singkatan": "Harga",
+    "type": "cost",
+    "satuan": "Rp",
+    "deskripsi": "Harga pembelian unit laptop dalam Rupiah (semakin rendah semakin baik)."
+  },
+  {
+    "id": "C2",
+    "nama": "Performa Multi-Core CPU",
+    "singkatan": "CPU",
+    "type": "benefit",
+    "satuan": "Skor PassMark",
+    "deskripsi": "Skor benchmark multi-core PassMark untuk kompilasi, Docker, IDE, dan pemrosesan data."
+  },
+  {
+    "id": "C3",
+    "nama": "Kapasitas RAM",
+    "singkatan": "RAM",
+    "type": "benefit",
+    "satuan": "GB",
+    "deskripsi": "Kapasitas memori utama untuk multitasking IDE, database lokal, browser, dan virtualisasi."
+  },
+  {
+    "id": "C4",
+    "nama": "Kapasitas Penyimpanan SSD",
+    "singkatan": "SSD",
+    "type": "benefit",
+    "satuan": "GB",
+    "deskripsi": "Kapasitas media penyimpanan SSD/NVMe untuk sistem operasi, proyek, dan dataset."
+  },
+  {
+    "id": "C5",
+    "nama": "Durasi Perlindungan Garansi Aktif",
+    "singkatan": "Garansi",
+    "type": "benefit",
+    "satuan": "Bulan",
+    "deskripsi": "Durasi garansi aktif dalam bulan (asumsi unit eks-enterprise/bekas = 1 bulan garansi toko)."
+  },
+  {
+    "id": "C6",
+    "nama": "Indeks Kualitas Rancang Bangun & Ekosistem Purna Jual",
+    "singkatan": "Build & Purna Jual",
+    "type": "benefit",
+    "satuan": "Skala 1–4",
+    "deskripsi": "Skala ordinal 1–4 berdasarkan kelas rancang bangun (build quality) dan dukungan layanan purna jual.",
+    "skalaKeterangan": {
+      "4": "Tier-1 Global Enterprise",
+      "3": "Tier-1 Consumer Mid-Range",
+      "2": "Tier-1 Consumer Entry-Level",
+      "1": "Tier-2 / Lokal White-Label"
+    }
+  }
+]
